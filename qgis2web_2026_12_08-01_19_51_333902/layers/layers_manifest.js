@@ -1,0 +1,1 @@
+window.OGIS_LAYER_MANIFEST = {"version":1,"generator":"qgis2web","mapFormat":"leaflet","projectTitle":"project","nextPermalink":2,"layers":[{"qgisId":"Kab_Kota_Dumai_80082eab_db6c_4132_a676_d3c6021ae2f3","permalink":"001","dataHash":"sha256:1fc2884c105b1f8b8c8fdded1a68232cd286e178cc5dfd8188e6cca5af11dd56","pbfHash":null,"pbfOptions":null,"outputKey":"Kab_Kota_Dumai_1"}]};
